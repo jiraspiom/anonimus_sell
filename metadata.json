@@ -1,0 +1,5 @@
+{
+  "name": "Visualizador de Arquitetura de Sistema",
+  "description": "Uma aplicação web interativa para visualizar e explorar uma arquitetura de sistema complexa, detalhando seus componentes e funcionalidades de forma organizada e esteticamente agradável.",
+  "requestFramePermissions": []
+}
